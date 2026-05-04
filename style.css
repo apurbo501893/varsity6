@@ -12,3 +12,13 @@
         clear: right;
     }
 }
+.box:first-child{
+background-color: blueviolet;
+}
+p,a, .box, [data-color="primary"]{
+    padding-top: 45px;
+}
+::selection{
+    background-color: aqua;
+    color: red;
+}
