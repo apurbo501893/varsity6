@@ -1,0 +1,14 @@
+.cards{
+    border: 3px solid palegreen;
+    img{
+        float: left;
+        display: flow-root;
+    }
+    .card{
+        border: 2px solid red;
+    }
+    .card:nth-child(2){
+        background-color: aqua;
+        clear: right;
+    }
+}
